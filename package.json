@@ -1,0 +1,37 @@
+{
+  "name": "issuesnap",
+  "version": "1.0.0",
+  "description": "Snap a bug report — one command to collect environment info and open a prefilled GitHub issue",
+  "license": "MIT",
+  "author": "EvangeLabs",
+  "repository": "github:EvangeLabs/issuesnap",
+  "type": "module",
+  "bin": {
+    "issuesnap": "./src/index.js"
+  },
+  "files": [
+    "src/"
+  ],
+  "scripts": {
+    "issuesnap": "node src/index.js",
+    "test:pipe": "node test-bug.js 2>&1 | node src/index.js",
+    "test:title": "node src/index.js",
+    "test:bug": "node test-bug.js"
+  },
+  "dependencies": {
+    "envinfo": "^7.14.0"
+  },
+  "keywords": [
+    "bug-report",
+    "issue",
+    "github",
+    "debugging",
+    "developer-tools",
+    "envinfo",
+    "cli"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "packageManager": "yarn@1.22.22+sha512.a6b2f7906b721bba3d67d4aff083df04dad64c399707841b7acf00f6b133b7ac24255f2652fa22ae3534329dc6180534e98d17432037ff6fd140556e2bb3137e"
+}
